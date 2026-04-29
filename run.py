@@ -27,4 +27,6 @@ def seed_admin():
 
 if __name__ == '__main__':
     seed_admin()
-    app.run(debug=True, port=5000)
+    port = 5000
+    print(f"Backend started on http://127.0.0.1:{port}")
+    app.run(debug=True, port=port)

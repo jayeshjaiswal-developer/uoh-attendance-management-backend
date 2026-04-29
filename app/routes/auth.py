@@ -8,6 +8,7 @@ auth_bp = Blueprint('auth', __name__)
 
 @auth_bp.route('/login', methods=['POST'])
 def login():
+    print("Method invoked: login()")
     data = request.get_json()
     email = data.get('email')
     password = data.get('password')
